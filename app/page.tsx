@@ -1,8 +1,12 @@
+import Header from "./components/Header";
+import Navbar from "./components/Navbar";
+
+
 export default function Home() {
-  return (
-    <div>
-      <h1>Привет, Next.js!</h1>
-      <p>Это мой первый саааййййтт</p>
-    </div>
-  );
+    return (
+        <div>
+            <Header title="Welcome" />
+            <Navbar name="Syimyk" age="67" />
+        </div>
+    );
 }
