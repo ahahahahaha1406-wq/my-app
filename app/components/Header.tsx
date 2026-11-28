@@ -1,10 +1,11 @@
+type HeaderProps ={
+    title: string;
+};
 
-function Header(props: { title: string }) {
-    return (
+export default function Header({title}: HeaderProps){
+    return(
         <div>
-            <h1 className="header">{props.title}</h1>
+            <h1 className="header ">{title}</h1>
         </div>
-    );
+    )
 }
-
-export default Header;
