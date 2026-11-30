@@ -8,8 +8,8 @@ export default function Counter() {
 
     return (
         <div className="counter">
-            <h1>My Calculator</h1>
-            <p> You clicked {count} times </p>
+            <h1>Счётчик нажатий</h1>
+            <p> Вы нажали {count} раз </p>
            <button onClick={() => setCount(count + 5)} >
              +5
            </button>
