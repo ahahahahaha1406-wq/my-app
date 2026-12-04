@@ -79,3 +79,54 @@
     background: #1e1827;
     transform: scale(1.05);
 }
+
+
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.title {
+    color: purple;
+    font-size: 32px;
+}
+
+.input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+.button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.title {
+    color: purple;
+    font-size: 32px;
+}
+
+.input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+.button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
